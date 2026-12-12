@@ -7,10 +7,10 @@ struct HeroView: View {
     let st: PrayerState
     let now: Date
 
-    private static let cx = 178.5
-    private static let cy = 168.0
-    private static let r = 150.0
-    private static let ticks: [(Prayer, Double)] = [
+    static let cx = 178.5
+    static let cy = 168.0
+    static let r = 150.0
+    static let ticks: [(Prayer, Double)] = [
         (.fajr, 0.03), (.sunrise, 0.12), (.dhuhr, 0.5), (.asr, 0.7), (.maghrib, 0.88), (.isha, 0.97),
     ]
 
